@@ -66,7 +66,7 @@ Kelima penelitian terdahulu memberi dasar untuk membandingkan representasi audio
 
 \section{Sinyal Audio Digital dan Prapemrosesan}
 
-Bagian ini membahas dasar pengolahan sinyal audio digital yang digunakan untuk menyiapkan rekaman sebelum fitur diekstraksi. Prapemrosesan mencakup pencuplikan, penyeragaman kanal, pemilihan segmen, dan normalisasi amplitudo. Lu dkk.\ menggunakan \textit{root mean square} (RMS) untuk mengukur tingkat sinyal pada tiap bingkai audio~\cite{lu2025dusafnet}.
+Sinyal audio digital digunakan sebagai masukan untuk ekstraksi fitur suara. Agar masukan dari berbagai rekaman sebanding, prapemrosesan menyeragamkan laju pencuplikan dan jumlah kanal, menentukan segmen yang akan diolah, serta menyesuaikan amplitudonya. Pemilihan segmen dan penyesuaian amplitudo didasarkan pada tingkat sinyal yang diukur menggunakan \textit{root mean square} (RMS)~\cite{lu2025dusafnet}.
 
 \subsection{Sinyal Audio Digital dan Laju Pencuplikan}
 
@@ -138,7 +138,7 @@ Pembatasan ini mencegah luapan nilai, meskipun dapat mengubah RMS akhir dari tar
 
 \section{Representasi \textit{Hand-crafted} (STFT, Skala Mel, dan MFCC)}
 
-Representasi \textit{hand-crafted} mengolah sinyal audio menjadi vektor fitur melalui tahap yang dirancang secara eksplisit berdasarkan pengetahuan domain. Bagian ini membahas STFT sebagai dasar analisis waktu--frekuensi, skala mel yang meniru persepsi pendengaran, dan MFCC sebagai ringkasan spektral~\cite{peng2025birdfbank}.
+Representasi \textit{hand-crafted} dibentuk dari ciri akustik yang ditentukan melalui pengolahan sinyal. Dalam ekstraksi MFCC, STFT digunakan untuk memperoleh spektrum pada setiap bingkai waktu. Energi pada spektrum tersebut kemudian dirangkum menggunakan bank filter mel dan diolah menjadi koefisien yang menggambarkan bentuk spektrum suara~\cite{peng2025birdfbank}.
 
 \subsection{Analisis Waktu--Frekuensi dengan STFT}
 
@@ -424,7 +424,7 @@ Nilai MRR dan Top-1 yang tinggi menunjukkan bahwa hasil teratas cenderung berasa
 \section{Ketahanan terhadap Derau dengan SNR Terkontrol dan Desain Berpasangan}
 \label{sec:ketahanan-derau}
 
-Rekaman lapangan sering kali memuat suara latar yang ikut terekam bersama suara burung. Ghaffari dan Devos menguji pengaruh derau alami dan perkotaan pada klasifikasi suara burung~\cite{ghaffari2024frontends}. Tingkat derau tambahan dapat dinyatakan melalui SNR.
+Derau alami dan perkotaan dapat memengaruhi pengenalan spesies pada rekaman suara burung~\cite{ghaffari2024frontends}. Untuk menilai pengaruh derau terhadap pencarian, kueri yang sama dapat diuji pada beberapa tingkat derau yang ditambahkan secara terkontrol.
 
 \subsection{Daya Sinyal, SNR, dan Pencampuran Derau}
 
@@ -540,7 +540,7 @@ Ambang $\tau^*$ memberikan keseimbangan terbaik antara penerimaan target dan pen
 
 \subsection{Ukuran Penerimaan Kueri}
 
-Kinerja penerimaan dinilai dengan beberapa ukuran~\cite{hassanzad2024youden}. Presisi penerimaan mengukur proporsi kueri yang diterima dengan benar:
+Presisi penerimaan mengukur proporsi kueri target di antara seluruh kueri yang diterima~\cite{hassanzad2024youden}:
 \begin{equation}\label{eq:acceptance-precision}
 \mathrm{Presisi}_{\mathrm{penerimaan}} = \frac{\text{target diterima}}{\text{target diterima + kontrol diterima}}
 \end{equation}
@@ -599,7 +599,7 @@ Rentang yang lebih kecil menunjukkan bahwa kinerja representasi lebih seragam pa
 
 \section{Kebocoran Data, Ketertelusuran, dan Keterulangan Penelitian}
 
-Pembagian data dan dokumentasi eksperimen memengaruhi kepercayaan terhadap hasil penelitian. Kebocoran data terjadi ketika informasi dari data uji masuk ke proses yang seharusnya independen, misalnya ketika rekaman dari perekam yang sama tersebar di kelompok latih dan uji~\cite{kapoor2023leakage}.
+Kebocoran data terjadi ketika informasi dari data uji masuk ke tahap yang seharusnya terpisah dari pengujian, misalnya ketika rekaman dari perekam yang sama tersebar di kelompok latih dan uji~\cite{kapoor2023leakage}.
 
 \subsection{Pemisahan Rekaman Berdasarkan Perekam}
 
