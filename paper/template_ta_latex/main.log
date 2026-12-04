@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.10.30)  27 NOV 2026 13:54
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.10.30)  4 DEC 2026 13:05
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -776,7 +776,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 217--221
 ] []
  []
 
-[57]) [58] (main.aux)
+[57] [58]) [59] (main.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
@@ -785,12 +785,12 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 1C46F42F5DA7E4243B0CAAC0FF4256A9;15260.
  ) 
 Here is how much of TeX's memory you used:
- 14427 strings out of 402511
- 282596 string characters out of 5435977
- 819829 words of memory out of 5000000
- 43384 multiletter control sequences out of 15000+600000
+ 14428 strings out of 402511
+ 282614 string characters out of 5435977
+ 819868 words of memory out of 5000000
+ 43385 multiletter control sequences out of 15000+600000
  633591 words of font info for 81 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  71i,12n,93p,1131b,536s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (75 pages).
+Output written on main.pdf (76 pages).

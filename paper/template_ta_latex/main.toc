@@ -71,8 +71,8 @@
 \contentsline {subsection}{\numberline {3.2.3}Prapemrosesan dan Audit Audio}{43}{subsection.3.2.3}%
 \contentsline {subsection}{\numberline {3.2.4}Pencarian Kemiripan Audio pada Kondisi Acuan}{45}{subsection.3.2.4}%
 \contentsline {subsection}{\numberline {3.2.5}Pengujian Ketahanan terhadap Derau pada SNR Terkontrol}{46}{subsection.3.2.5}%
-\contentsline {subsection}{\numberline {3.2.6}Kalibrasi Ambang dan Pengujian Penerimaan Kueri}{47}{subsection.3.2.6}%
+\contentsline {subsection}{\numberline {3.2.6}Kalibrasi Ambang dan Pengujian Penerimaan Kueri}{48}{subsection.3.2.6}%
 \contentsline {subsection}{\numberline {3.2.7}Pengujian Kestabilan Pencarian pada Lima Profil Derau Lokasi}{49}{subsection.3.2.7}%
-\contentsline {subsection}{\numberline {3.2.8}Diagnosis Kegagalan Pencarian dan Audit Pendengaran}{49}{subsection.3.2.8}%
+\contentsline {subsection}{\numberline {3.2.8}Diagnosis Kegagalan Pencarian dan Audit Pendengaran}{50}{subsection.3.2.8}%
 \contentsline {subsection}{\numberline {3.2.9}Evaluasi Penelitian}{51}{subsection.3.2.9}%
 \contentsline {chapter}{DAFTAR PUSTAKA}{53}{section*.15}%

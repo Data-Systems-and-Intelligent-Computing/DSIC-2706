@@ -227,6 +227,15 @@ Hannah Muckenhirn, Pavel Korshunov, Mathew Magimai-Doss, and Sébastien Marcel.
   Processing}, 2017.
 \newblock doi: \url{https://doi.org/10.1109/TASLP.2017.2743340}.
 
+\bibitem{rauch2025birdset}
+Lukas Rauch, Raphael Schwinger, Moritz Wirth, Ren{\'e} Heinrich, Denis
+  Huseljic, Marek Herde, Jonas Lange, Stefan Kahl, Bernhard Sick, Sven
+  Tomforde, and Christoph Scholz.
+\newblock {BirdSet}: A large-scale dataset for audio classification in avian
+  bioacoustics.
+\newblock In {\em International Conference on Learning Representations}, 2025.
+\newblock Makalah konferensi {ICLR} 2025.
+
 \bibitem{anderson2021rms}
 H.~Luke Anderson, Ammon Perkes, Julian~S. Gottfried, Hayden~B. Davies, David~J.
   White, and Marc~F. Schmidt.
