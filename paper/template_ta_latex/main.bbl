@@ -43,9 +43,9 @@ Rizki~Adrian Bennovry, Alber Analafean, Nabilah~Andika Fitriati, Helma~Lia
   Putri, Catherine Firdhasari~Maulida Sinaga, Christyan~Tamaro Nadeak, Ardika
   Satria, and Ade Lailani.
 \newblock Implementasi model transfer learning arsitektur {ConvNeXt} untuk
-  klasifikasi suara burung di taman nasional way kambas.
-\newblock In {\em Prosiding Seminar Nasional Sains dan Teknologi Seri III},
-  volume~2, pages 638--650. Universitas Terbuka, 2025.
+  klasifikasi suara burung di {Taman Nasional Way Kambas}.
+\newblock {\em Prosiding Seminar Nasional Sains dan Teknologi Seri III},
+  2(1):638--650, 2025.
 \newblock
   \url{https://conference.ut.ac.id/index.php/saintek/article/view/5073}.
 
@@ -150,12 +150,11 @@ Burooj Ghani and Sarah Hallerberg.
 \newblock {\em Applied Sciences}, 11(19):9226, 2021.
 \newblock doi: \url{https://doi.org/10.3390/app11199226}.
 
-\bibitem{milewski2023cosine}
-Krzysztof Milewski, Szymon Zaporowski, and Andrzej Czy{\.{z}}ewski.
-\newblock Comparison of the ability of neural network model and humans to
-  detect a cloned voice.
-\newblock {\em Electronics}, 12(21):4458, 2023.
-\newblock doi: \url{https://doi.org/10.3390/electronics12214458}.
+\bibitem{salton1975vectorspace}
+G.~Salton, A.~Wong, and C.~S. Yang.
+\newblock A vector space model for automatic indexing.
+\newblock {\em Communications of the ACM}, 18(11):613--620, 1975.
+\newblock doi: \url{https://doi.org/10.1145/361219.361220}.
 
 \bibitem{musgrave2020metric}
 Kevin Musgrave, Serge Belongie, and Ser-Nam Lim.

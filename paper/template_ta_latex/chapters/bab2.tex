@@ -66,7 +66,7 @@ Kelima penelitian terdahulu memberi dasar untuk membandingkan representasi audio
 
 \section{Sinyal Audio Digital dan Prapemrosesan}
 
-Sinyal audio digital digunakan sebagai masukan untuk ekstraksi fitur suara. Agar masukan dari berbagai rekaman sebanding, prapemrosesan menyeragamkan laju pencuplikan dan jumlah kanal, menentukan segmen yang akan diolah, serta menyesuaikan amplitudonya. Pemilihan segmen dan penyesuaian amplitudo didasarkan pada tingkat sinyal yang diukur menggunakan \textit{root mean square} (RMS)~\cite{lu2025dusafnet}.
+Sinyal audio digital digunakan sebagai masukan untuk ekstraksi fitur suara. Agar masukan dari berbagai rekaman sebanding, prapemrosesan menyeragamkan laju pencuplikan dan jumlah kanal, menentukan segmen yang akan diolah, serta menyesuaikan amplitudonya. Tingkat sinyal yang diukur menggunakan \textit{root mean square} (RMS) dapat digunakan untuk memilih segmen yang memuat suara burung~\cite{lu2025dusafnet}. Dalam penelitian ini, RMS juga digunakan untuk menyesuaikan amplitudo.
 
 \subsection{Sinyal Audio Digital dan Laju Pencuplikan}
 
@@ -291,7 +291,7 @@ Pada BirdNET v2.4 yang digunakan dalam penelitian ini, setiap jendela menghasilk
 \section{Ruang \textit{Embedding}, Normalisasi L2, dan Kemiripan Kosinus}
 \label{sec:kemiripan-kosinus}
 
-Setiap rekaman direpresentasikan sebagai vektor dalam ruang berdimensi tinggi. Kemiripan antarrekaman kemudian diukur berdasarkan arah vektor dalam ruang tersebut~\cite{milewski2023cosine}.
+Setiap rekaman direpresentasikan sebagai vektor dalam ruang berdimensi tinggi. Kemiripan antarrekaman kemudian diukur berdasarkan arah vektor dalam ruang tersebut~\cite{salton1975vectorspace}.
 
 \subsection{Vektor Kueri dan Galeri}
 
