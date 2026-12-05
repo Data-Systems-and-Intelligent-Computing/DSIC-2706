@@ -6,7 +6,7 @@ const path = require('node:path');
 const os = require('node:os');
 const { createRequire } = require('node:module');
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..', '..');
 const RATE = 32000;
 const SECONDS = 5;
 const FILES = [

@@ -4,7 +4,7 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const { prepareAudio } = require('./02_siapkan_audio.cjs');
 const { mfccSummary, cosine } = require('./03_hitung_kemiripan.cjs');
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..', '..');
 
 function cropCall(clip, bounds) {
   if (!Number.isFinite(bounds.start_sec) || !Number.isFinite(bounds.end_sec) ||

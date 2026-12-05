@@ -13,6 +13,6 @@
 
 Eksperimen E0–E5 memiliki artefak selesai/terverifikasi. Revisi 15 Oktober melaporkan H3 sebagai bukti eksploratif yang bergantung pada metrik dan subset lokasi; H4 reformulasi juga eksploratif. Lihat [catatan revisi](REVISION_SUPERVISOR_2026-10-15.md) dan [matriks revisi](../results/tables/28_rq_hypothesis_matrix_revised_2026-10-15.csv). E4 tidak diulang dan tidak menguji burung in-situ.
 
-Peta seluruh folder dan file aktif tersedia di `../PROJECT_STRUCTURE.md`.
+Peta seluruh folder dan file aktif tersedia di [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md). Bahan teori ada di [teori-dasar/](teori-dasar/README.md), materi belajar di [belajar/](belajar/README.md), dan materi seminar proposal di `seminar-proposal/`.
 
 Dokumen dibaca sesuai tanggal dan cakupannya. Narasi H3 pada CROSSCHECK 12 Oktober serta matriks 23/27 telah diperjelas oleh revisi 15/18 Oktober. CURRENT_STATUS dan entri bimbingan lama yang menyebut audit 0/120 tidak menggantikan laporan 30 Oktober. Kelengkapan bukti komputasional untuk mulai menulis tidak sama dengan persetujuan akhir pembimbing atau naskah selesai.

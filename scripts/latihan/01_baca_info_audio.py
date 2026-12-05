@@ -8,7 +8,7 @@ from pathlib import Path
 import struct
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 FILES = (
     ("Query", "savnig1/XC42472.mp3"),
     ("Gallery relevan", "savnig1/XC120964.mp3"),

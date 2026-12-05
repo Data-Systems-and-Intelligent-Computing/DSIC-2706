@@ -108,7 +108,7 @@ Definisi sederhana di atas merujuk konteks naskah dan implementasi, bukan kutipa
 - [Audit klaim latar belakang](AUDIT_KLAIM_LATAR_BELAKANG_2026-10-31.md) menghubungkan klaim dengan bukti.
 - [Pembagian data](../../../data/manifests/dataset_split.csv), [unknown](../../../data/manifests/unknown_open_set_manifest.csv), dan [kode representasi](../../../src/embeddings.py) menjelaskan istilah dalam implementasi aktif.
 - [Kode retrieval](../../../src/retrieve.py), [ambang](../../../src/calibrate_threshold.py), dan [diagnostik E5](../../../scripts/run_e5_diagnostics.py) menjadi acuan definisi metrik/label operasional.
-- [Paket belajar dan hitungan](../../../learning/PAKET_BELAJAR_UJIAN/README.md) menyediakan latihan lebih lengkap.
+- [Paket belajar dan hitungan](../../../docs/belajar/PAKET_BELAJAR_UJIAN/README.md) menyediakan latihan lebih lengkap.
 
 ## 8. Kemiripan kosinus: bagaimana komputer membandingkan suara kita?
 

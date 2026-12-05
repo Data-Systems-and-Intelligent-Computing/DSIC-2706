@@ -5,7 +5,7 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const { prepareAudio } = require('./02_siapkan_audio.cjs');
 const { mfccSummary, cosine } = require('./03_hitung_kemiripan.cjs');
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..', '..');
 const hash = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 
 function retrievalMetrics(ranking, targetSpecies, k = 10) {

@@ -42,7 +42,7 @@ diaudit tetap dipertahankan sebagai artefak terpisah; ia tidak memakai R3.
 - audit SNR tetap akurat saat gain pasca-campur diperlukan;
 - pemeriksaan manifes restart yang sudah ada.
 
-Tidak ada uji audio/model nyata pada Fase A. Runtime Python yang tersedia di
-Codex belum memiliki dependensi proyek seperti `librosa`, `PyYAML`, dan
+Tidak ada uji audio/model nyata pada Fase A. Runtime Python yang tersedia saat itu
+belum memiliki dependensi proyek seperti `librosa`, `PyYAML`, dan
 `scikit-learn`; lingkungan proyek perlu disiapkan secara eksplisit sebelum
 smoke test audio pertama.

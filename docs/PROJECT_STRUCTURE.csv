@@ -7,7 +7,7 @@ configs,Parameter beku dan indeks active run.
 data,"Audio asli, manifes, dan registry data."
 docs,"Dokumen metode, catatan keputusan, dan audit historis di docs/research/audits/."
 experiments,Registri E0–E5.
-learning,"Latihan, panduan, dan arsip teori di learning/teori_dasar/."
+docs/belajar,"Panduan belajar, paket persiapan ujian, dan catatan latihan."
 notebooks,Notebook yang dapat dibaca/run per eksperimen.
 paper,"Naskah, pustaka, dan bahan naskah di paper/figures/ serta paper/tables/."
 Rencana-eksperimen-bimbingan,Rencana/logbook historis dan status terkini.
@@ -15,5 +15,7 @@ results,"Run, keluaran kode, dan bukti di results/artifacts/."
 scripts,Runner dan pembangun indeks.
 src,Fungsi pipeline.
 tests,Validasi integritas serta metode.
-Teori Dasar,Draf teori dan arsip gambar asli dari pembimbing.
+docs/teori-dasar,Draf teori dari pembimbing serta panduan dan ilustrasi lama.
+docs/seminar-proposal,Slide dan formulir pendaftaran seminar proposal.
+scripts/latihan,Kode latihan 01–06; bukan bukti E0–E5.
 tmp,Berkas kerja sementara untuk pemeriksaan dan pengolahan lokal.

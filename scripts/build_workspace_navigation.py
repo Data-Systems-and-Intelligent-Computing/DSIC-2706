@@ -120,7 +120,7 @@ Struktur:
 Validasi terakhir: 25 pemeriksaan lulus. Test tidak mengunduh data, menghapus data, atau menjalankan ulang E2–E5.
 ''')
 
-write(ROOT / 'learning/README.md', '''# Learning
+write(ROOT / 'docs/belajar/README.md', '''# Belajar
 
 Latihan 01–06 adalah jalur belajar bertahap: mengenal file audio, menyamakan bentuk audio, MFCC, retrieval kecil, inspeksi panggilan, dan audit manifes.
 
@@ -175,7 +175,7 @@ Dokumen aktif untuk membaca hasil dan metode:
 
 Eksperimen E0–E5 memiliki artefak selesai/terverifikasi. H3 diuji dari raw E4 sebagai stabilitas retensi lintas lima profil noise dan didukung; E4 tetap tidak menguji rekaman burung in-situ.
 
-Peta seluruh folder dan file aktif tersedia di `../PROJECT_STRUCTURE.md`.
+Peta seluruh folder dan file aktif tersedia di [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md).
 ''')
 
 audit_dir = ROOT / 'docs/research/audits/Audit Pembaruan'
@@ -206,7 +206,10 @@ folders = [
     ('data', 'Audio asli, manifes, dan registry data.'),
     ('docs', 'Dokumen metode, catatan keputusan, dan audit historis di docs/research/audits/.'),
     ('experiments', 'Registri E0–E5.'),
-    ('learning', 'Latihan, panduan, dan arsip teori di learning/teori_dasar/.'),
+    ('docs/belajar', 'Panduan belajar, paket persiapan ujian, dan catatan latihan.'),
+    ('docs/teori-dasar', 'Draf teori dari pembimbing serta panduan dan ilustrasi lama.'),
+    ('docs/seminar-proposal', 'Slide dan formulir pendaftaran seminar proposal.'),
+    ('scripts/latihan', 'Kode latihan 01-06; bukan bukti E0-E5.'),
     ('notebooks', 'Notebook yang dapat dibaca/run per eksperimen.'),
     ('paper', 'Naskah, pustaka, dan bahan naskah di paper/figures/ serta paper/tables/.'),
     ('Rencana-eksperimen-bimbingan', 'Rencana/logbook historis dan status terkini.'),
@@ -215,9 +218,9 @@ folders = [
     ('src', 'Fungsi pipeline.'),
     ('tests', 'Validasi integritas serta metode.'),
 ]
-with (ROOT / 'PROJECT_STRUCTURE.csv').open('w', newline='', encoding='utf-8') as handle:
+with (ROOT / 'docs/PROJECT_STRUCTURE.csv').open('w', newline='', encoding='utf-8') as handle:
     writer = csv.writer(handle); writer.writerow(['folder', 'role']); writer.writerows(folders)
-write(ROOT / 'PROJECT_STRUCTURE.md', '''# Peta Folder Aktif
+write(ROOT / 'docs/PROJECT_STRUCTURE.md', '''# Peta Folder Aktif
 
 `PROJECT_STRUCTURE.csv` memberi peta singkat seluruh folder utama. Gunakan peta berikut saat menulis laporan atau belajar kode.
 
@@ -236,7 +239,10 @@ write(ROOT / 'PROJECT_STRUCTURE.md', '''# Peta Folder Aktif
 | `docs/` | Dokumen metode, catatan keputusan, dan audit historis di `docs/research/audits/`. |
 | `paper/` | Naskah dan pustaka. `paper/figures/` menyimpan gambar untuk naskah dan `paper/tables/` untuk tabel naskah. |
 | `tests/` | Pengujian integritas dan metode. |
-| `learning/` | Latihan, panduan, dan arsip teori di `learning/teori_dasar/`. |
+| `docs/teori-dasar/` | Draf teori dari pembimbing; panduan dan ilustrasi lama di `docs/teori-dasar/panduan/`. |
+| `docs/belajar/` | Panduan belajar, paket persiapan ujian, dan catatan latihan. |
+| `docs/seminar-proposal/` | Slide dan formulir pendaftaran seminar proposal. |
+| `scripts/latihan/` | Kode latihan 01–06 (bukan bukti E0–E5). |
 | `Rencana-eksperimen-bimbingan/` | Catatan pembimbing, logbook, dan audit pendengaran. |
 | `Administrasi/` | Dokumen administrasi akademik. |
 | `tmp/` | Pratinjau, berkas kerja sementara, dan cache alat. |
@@ -251,7 +257,7 @@ write(ROOT / 'README.md', '''# DSIC-2706 — Tugas Akhir Bioacoustic Similarity 
 
 Repositori ini mengevaluasi representasi audio beku untuk retrieval burung Indonesia ketika kueri dicampur derau lapangan ITERA.
 
-Mulai dari [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md). Untuk melihat hasil siap pakai laporan:
+Mulai dari [PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md). Untuk melihat hasil siap pakai laporan:
 
 - gambar: `results/figures/`
 - tabel angka CSV: `results/tables/`

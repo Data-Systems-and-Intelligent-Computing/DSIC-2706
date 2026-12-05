@@ -344,7 +344,7 @@ Untuk setiap kasus, isi identitas pendengar, tanggal, berkas/kasus, apakah suara
 
 Lakukan bertahap agar tidak lelah. Jangan menandai 120 selesai hanya karena pemutar/klip sudah dibuat. Pada bukti persiapan, audit formal penuh masih terbuka. Panduan ini tidak menambahkan pengamatan manusia.
 
-Rincian operasional ada di [panduan audit dan penjelasan lisan](../Rencana-eksperimen-bimbingan/PANDUAN_AUDIT_E5_DAN_PENJELASAN_LISAN.md) dan [README audit](../Rencana-eksperimen-bimbingan/audit-pendengaran-E5/README.md).
+Rincian operasional ada di [panduan audit dan penjelasan lisan](../../Rencana-eksperimen-bimbingan/PANDUAN_AUDIT_E5_DAN_PENJELASAN_LISAN.md) dan [README audit](../../Rencana-eksperimen-bimbingan/audit-pendengaran-E5/README.md).
 
 ## 15. Variabel dan alasan perbandingannya cukup adil
 
@@ -488,15 +488,15 @@ Jawaban singkat: (1) Top-1 salah, ukuran urutan masih dapat memberi kredit. (2) 
 
 ## Sumber aktif untuk menelusuri angka
 
-- [README penelitian](../README.md).
-- [RQ](../docs/research/rq.md), [hipotesis dan riwayat reformulasi](../docs/research/hypotheses.md), [batas cakupan](../docs/research/scope-freeze.md), [reframe](../docs/research/scope-reframe-2026-10-12.md).
-- [E0](../results/tables/01_e0_summary.csv), [E1](../results/tables/10_e1_clean_retrieval_summary.csv), [E2](../results/tables/11_e2_snr_robustness.csv).
-- [Daftar spesies dan jumlah rekaman](../results/tables/05_eda_target_species_summary.csv).
-- [Ambang E3](../results/tables/12_e3_frozen_thresholds.csv), [hasil E3](../results/tables/13_e3_threshold_transfer.csv), [E4](../results/tables/14_e4_domain_shift.csv).
-- [Diagnostik E5](../results/tables/15_e5_failure_mode_summary.csv), [kasus pilihan](../results/tables/16_e5_selected_case_manifest.csv).
-- [Matriks RQ/hipotesis revisi](../results/tables/28_rq_hypothesis_matrix_revised_2026-10-15.csv), [H3 tanpa/sama Kebun Raya](../results/reproductions/H3_sensitivity_20261015/tables/h3_swing_summary.csv), [analisis membuang satu lokasi bergantian](../results/reproductions/H3_leave_one_location_out_20261018/).
-- [Kode metrik yang digunakan](../src/retrieve.py), [MFCC](../src/mfcc.py), [embedding](../src/embeddings.py), [persiapan audio](../src/preprocess.py), [pencampuran](../src/mix_noise.py).
-- [Pelaksana E3 aktif](../scripts/run_e3_open_set.py), [pelaksana E5 aktif dan aturan kategorinya](../scripts/run_e5_diagnostics.py).
-- [Catatan pembimbing aktif](../Rencana-eksperimen-bimbingan/CATATAN_PROGRES_BIMBINGAN.md), [bukti reproduksi](../docs/REPRODUKSI_LINGKUNGAN_BARU_2026-10-16.md), [ringkasan tes](../results/artifacts/reproducibility/test_summary_2026-10-18.json).
+- [README penelitian](../../README.md).
+- [RQ](../research/rq.md), [hipotesis dan riwayat reformulasi](../research/hypotheses.md), [batas cakupan](../research/scope-freeze.md), [reframe](../research/scope-reframe-2026-10-12.md).
+- [E0](../../results/tables/01_e0_summary.csv), [E1](../../results/tables/10_e1_clean_retrieval_summary.csv), [E2](../../results/tables/11_e2_snr_robustness.csv).
+- [Daftar spesies dan jumlah rekaman](../../results/tables/05_eda_target_species_summary.csv).
+- [Ambang E3](../../results/tables/12_e3_frozen_thresholds.csv), [hasil E3](../../results/tables/13_e3_threshold_transfer.csv), [E4](../../results/tables/14_e4_domain_shift.csv).
+- [Diagnostik E5](../../results/tables/15_e5_failure_mode_summary.csv), [kasus pilihan](../../results/tables/16_e5_selected_case_manifest.csv).
+- [Matriks RQ/hipotesis revisi](../../results/tables/28_rq_hypothesis_matrix_revised_2026-10-15.csv), [H3 tanpa/sama Kebun Raya](../../results/reproductions/H3_sensitivity_20261015/tables/h3_swing_summary.csv), [analisis membuang satu lokasi bergantian](../../results/reproductions/H3_leave_one_location_out_20261018/).
+- [Kode metrik yang digunakan](../../src/retrieve.py), [MFCC](../../src/mfcc.py), [embedding](../../src/embeddings.py), [persiapan audio](../../src/preprocess.py), [pencampuran](../../src/mix_noise.py).
+- [Pelaksana E3 aktif](../../scripts/run_e3_open_set.py), [pelaksana E5 aktif dan aturan kategorinya](../../scripts/run_e5_diagnostics.py).
+- [Catatan pembimbing aktif](../../Rencana-eksperimen-bimbingan/CATATAN_PROGRES_BIMBINGAN.md), [bukti reproduksi](../REPRODUKSI_LINGKUNGAN_BARU_2026-10-16.md), [ringkasan tes](../../results/artifacts/reproducibility/test_summary_2026-10-18.json).
 
 Jika narasi lama berbeda dengan hasil/scope aktif, gunakan sumber aktif dan catatan revisinya. Panduan ini membedakan hasil yang telah diamati, alasan rancangan yang dapat dijelaskan, dan dugaan yang belum diuji.
