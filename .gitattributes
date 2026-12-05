@@ -27,10 +27,10 @@ scripts/e4_run_identity_v2.py -text -eol
 *.xlsx binary
 *.docx binary
 paper/bibliography/bibliography.rar filter=lfs diff=lfs merge=lfs -text
-# GitHub language statistics: count source code (Python) and the thesis (TeX) only.
-*.ipynb linguist-documentation
+# GitHub language statistics: show only notebooks, Python and the thesis (TeX).
 *.html linguist-documentation
 *.js linguist-documentation
+*.cjs linguist-documentation
 *.mmd linguist-documentation
-Rencana-eksperimen-bimbingan/** linguist-documentation
-learning/** linguist-documentation
+*.ps1 linguist-documentation
+Makefile linguist-documentation
